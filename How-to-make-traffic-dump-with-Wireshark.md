@@ -9,6 +9,6 @@ To dump network traffic with Wireshark on Windows, do the following steps:
 Press enter to start traffic capture process.
 5. Go to the blocked website over HTTP and HTTPS.
 6. Stop traffic capture using a button with red square picture on top panel. Press file → save as to save data file.
-7. Send it to iam@valdikss.org.ru
+7. If asked to provide the file, send it to iam@valdikss.org.ru
 
 Perform these steps twice, with GoodbyeDPI and without it.
